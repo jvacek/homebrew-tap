@@ -21,8 +21,9 @@ cask "transmission-swift" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/TransmissionSwift.app"]
   end
 
+  # Sandboxed: preferences and caches live inside the container.
   zap trash: [
+    "~/Library/Application Scripts/jvacek.TransmissionSwift",
     "~/Library/Containers/jvacek.TransmissionSwift",
-    "~/Library/Preferences/jvacek.TransmissionSwift.plist",
   ]
 end
