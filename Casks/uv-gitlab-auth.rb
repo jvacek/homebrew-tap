@@ -1,6 +1,6 @@
 cask "uv-gitlab-auth" do
-  version "0.5.0"
-  sha256 "017b56efe20bb9c055967c8ff86406f8117a3d359061993b31fc6b34d69698fe"
+  version "0.5.1"
+  sha256 "0569f9dd44405524d99cdfced59d5d5cfc5b4941738fe66289071a75948688da"
 
   url "https://github.com/jvacek/uv-gitlab-auth/releases/download/v#{version}/uv-gitlab-auth.zip"
   name "uv GitLab Auth"
