@@ -1,8 +1,8 @@
 cask "uv-gitlab-auth" do
-  version "0.2.0"
-  sha256 "7703b2f0c60bdd7ff465a43fd553f315de63cd044d1359bc1e8b391a2239b7bc"
+  version "0.3.0"
+  sha256 "de6e885e514591913fe32d590914c3b0f4fca83912b7e9f9881590414bd1bd8f"
 
-  url "https://github.com/jvacek/uv-gitlab-auth/releases/download/app-v#{version}/uv-gitlab-auth.zip"
+  url "https://github.com/jvacek/uv-gitlab-auth/releases/download/v#{version}/uv-gitlab-auth.zip"
   name "uv GitLab Auth"
   desc "Keeps uv logged in to a GitLab package registry with a token that renews itself"
   homepage "https://github.com/jvacek/uv-gitlab-auth"
