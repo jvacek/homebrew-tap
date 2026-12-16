@@ -1,6 +1,6 @@
 cask "transmission-swift" do
-  version "0.9.1"
-  sha256 "5920311c54bafcacf5ffc63d6a727b81117cf4ed68395b43aa11912bb141942c"
+  version "0.9.2"
+  sha256 "4916e1411220a861ffa146074d151af5d9d0619de80eb85e7a4ff88cd6e9d171"
 
   url "https://github.com/jvacek/TransmissionSwift/releases/download/v#{version}/TransmissionSwift-v#{version}-universal.zip"
   name "TransmissionSwift"
